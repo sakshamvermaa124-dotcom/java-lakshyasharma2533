@@ -22,3 +22,13 @@ Understand the fundamentals of Core Java OOP and establish the local environment
 
 - Configured local environment, Maven dependencies, and automated test runners.
 - Completed Core Java OOP research and setup milestones.
+
+
+## 5. Testing & Code Review Verification
+- **Automated Unit Tests:** Executed test suite via Maven (`mvn clean test`). All unit tests covering model validation, repository persistence, and service business logic passed successfully.
+- **Code Review Checklist:**
+  - Adherence to clean code and SOLID OOP principles.
+  - Proper separation of concerns (DTO, Model, Repository, Service, Exception).
+  - Explicit custom exception handling with descriptive SLF4J/Logback logs.
+  - No hardcoded secrets or environment-specific values.
+- **Build Status:** Green (`BUILD SUCCESS`), CI pipeline verified.
